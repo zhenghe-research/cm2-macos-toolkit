@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Creator Micro 2 status light: shows Claude Code session states on the device.
+  install.sh renders this template into ~/Library/LaunchAgents/local.cm2-lights.plist with
+  absolute paths, because launchd expands neither ~ nor $HOME.
+  Stop it before writing keys with Input: launchctl bootout gui/$(id -u)/local.cm2-lights
+  Remove: uninstall.sh (see README.md).
+-->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.cm2-lights</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>@CM2_LIGHTD@</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>10</integer>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>StandardErrorPath</key>
+	<string>@CM2_LOG@</string>
+</dict>
+</plist>

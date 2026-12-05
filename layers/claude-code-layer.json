@@ -1,0 +1,456 @@
+{
+  "keyboard": "creator_micro_v2",
+  "language": "us",
+  "layer": {
+    "id": 0,
+    "name": "Claude Code",
+    "color": "#D97757",
+    "os": 0,
+    "lights": {
+      "backlight": {
+        "effect": "solid",
+        "brightness": 0.55,
+        "speed": 0.5,
+        "magic": 1,
+        "color": "#D97757"
+      },
+      "underglow": {
+        "effect": "solid",
+        "brightness": 0.55,
+        "speed": 0.5,
+        "magic": 1,
+        "color": "#D97757"
+      }
+    },
+    "layout": {
+      "base": [
+        [
+          {
+            "keycode": "KC_ESC"
+          },
+          {
+            "keycode": "KC_BSPC"
+          }
+        ],
+        [
+          {
+            "keycode": "KA_0"
+          },
+          {
+            "keycode": "KA_1"
+          },
+          {
+            "keycode": "KA_2"
+          },
+          {
+            "keycode": "KA_3"
+          }
+        ],
+        [
+          {
+            "keycode": "KA_4"
+          },
+          {
+            "keycode": "KA_5"
+          },
+          {
+            "keycode": "KA_6"
+          },
+          {
+            "keycode": "KC_TAB"
+          }
+        ],
+        [
+          {
+            "keycode": "KA_7"
+          },
+          {
+            "keycode": "KA_8"
+          },
+          {
+            "keycode": "KC_ENT"
+          }
+        ]
+      ],
+      "encoders": [
+        [
+          {
+            "keycode": "KC_UP"
+          },
+          {
+            "keycode": "KC_DOWN"
+          },
+          {
+            "keycode": "KA_9"
+          }
+        ]
+      ],
+      "joystick": {
+        "type": "RADIAL",
+        "sectors": [
+          {
+            "k": "KC_DOWN",
+            "a1": 0.1875,
+            "a2": 0.3125
+          },
+          {
+            "k": "KA_10",
+            "a1": 0.3125,
+            "a2": 0.4375
+          },
+          {
+            "k": "KC_LEFT",
+            "a1": 0.4375,
+            "a2": 0.5625
+          },
+          {
+            "k": "KC_SLSH",
+            "a1": 0.5625,
+            "a2": 0.6875
+          },
+          {
+            "k": "KC_UP",
+            "a1": 0.6875,
+            "a2": 0.8125
+          },
+          {
+            "k": "KA_11",
+            "a1": 0.8125,
+            "a2": 0.9375
+          },
+          {
+            "k": "KC_RGHT",
+            "a1": 0.9375,
+            "a2": 0.0625
+          },
+          {
+            "k": "KA_12",
+            "a1": 0.0625,
+            "a2": 0.1875
+          }
+        ]
+      }
+    }
+  },
+  "actions": [
+    {
+      "id": 0,
+      "name": "Cycle permission mode",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LSFT",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_TAB",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LSFT",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Transcript",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_O",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Task list",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_T",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Background tasks",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_B",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Rewind",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_ESC",
+          "delay": 50,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_ESC",
+          "delay": 50,
+          "actionType": 2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "History search",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_R",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Edit in editor",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_G",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "New line",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_J",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Stash prompt",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_S",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Redraw screen",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_L",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Delete to line start",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_U",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Paste image",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_V",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Paste deleted text",
+      "color": "#D97757",
+      "icon": "icon-comment-framer",
+      "keyInputs": [
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 1
+        },
+        {
+          "keycode": "KC_Y",
+          "delay": 0,
+          "actionType": 2
+        },
+        {
+          "keycode": "KC_LCTL",
+          "delay": 0,
+          "actionType": 0
+        }
+      ]
+    }
+  ],
+  "actionGroups": [
+    {
+      "id": 0,
+      "name": "Claude Code",
+      "actionIds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  ],
+  "multiactions": [],
+  "multiactionGroups": [],
+  "smartActions": [],
+  "smartActionGroups": []
+}
